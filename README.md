@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://picui.ogmua.cn/s1/2026/09/01/6a96d27566a61.webp"><img src="https://picui.ogmua.cn/s1/2026/09/01/6a96d27566a61.webp" alt="ReAgentLogo" /></a>
+  <a href="docs/assets/reagent-logo.webp"><img src="docs/assets/reagent-logo.webp" alt="ReAgentLogo" /></a>
 </p>
 
 # ReAgent
@@ -72,7 +72,7 @@ $env:DEEPSEEK_API_KEY="你的_key"
 
 ## 架构
 
-[![ReAgent 架构图](https://picui.ogmua.cn/s1/2026/09/01/6a96dd57db34c.webp)](https://picui.ogmua.cn/s1/2026/09/01/6a96dd57db34c.webp)
+[![ReAgent 架构图](docs/assets/reagent-architecture.webp)](docs/assets/reagent-architecture.webp)
 
 ```text
 用户自然语言需求
